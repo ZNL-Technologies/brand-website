@@ -13,8 +13,8 @@
 | Last verified integration commit | `9b76f0f` — confirmed: matches `develop` HEAD both locally and on `origin/develop` |
 | Last confirmed feature branch | `feature/week-1-design-shell-homepage` |
 | Last confirmed feature commit | `20efe31` — local commit reported; remote push not yet verified |
-| Current implementation owner | `NONE — set before editing` |
-| Current work package | `NONE` |
+| Current implementation owner | `Codex` |
+| Current work package | `SEC-01` |
 | Sanity project | `9vajygee` |
 | Sanity dataset | `production — read-only` |
 
@@ -51,18 +51,8 @@ Until those checks pass, Week 1 remains the Claude-to-Codex handoff boundary, no
 
 ## Active work package
 
-No active work package is authorized by this initial file.
+SEC-01 — Critical dependency remediation (IMPLEMENTED)
 
-When work starts, replace this section with:
+Codex on feature/critical-dependency-patches from 8882811b209410edb3f64709b4c6798cbce13e74. Trueman requested remediation and owns review. Update Next.js, its ESLint configuration and DOMPurify for alerts #23, #25, #79 and #82. Verify resolved versions, lint, types, tests and build. No deployment or infrastructure changes.
 
-- Work package ID:
-- Objective:
-- State:
-- Active writer:
-- Review owner:
-- Branch:
-- Starting commit:
-- Approved scope:
-- Explicit exclusions:
-- Acceptance criteria:
-- Required evidence:
+Implementation commit e14a7d98e87f45dc3c4a68d1b63ac33dab8b79ab. Next.js and eslint-config-next 15.5.29, sharp 0.35.6 and DOMPurify 3.5.1. Aligned Playwright and its core to 1.66.0 within the existing range to resolve incompatible Page types. ESLint, typecheck, 3 unit tests, staging production-mode build and 3 Chromium tests passed. Browser checks used local Chromium and a loopback server. Awaiting owner review and default-branch Dependabot rescan. No deployment.
