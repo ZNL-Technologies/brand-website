@@ -55,6 +55,9 @@
     "sanity": {
       "@sanity/cli": "8.41.0"
     },
-    "smol-toml": "1.9.1"
+    "smol-toml": "1.9.1",
+    "isomorphic-dompurify": {
+      "jsdom": "29.1.1"
+    }
   }
 }
